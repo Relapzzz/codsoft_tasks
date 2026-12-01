@@ -1,0 +1,10 @@
+Model,Family,Accuracy,Precision,Recall,F1,ROC-AUC
+PhishGuard Hybrid (stacked),Hybrid,0.9886,0.9755,0.953,0.9641,0.9975
+Linear SVM (char n-grams),Char n-grams,0.9839,0.9764,0.9227,0.9488,0.9957
+Logistic Regression (char n-grams),Char n-grams,0.9824,0.9746,0.9145,0.9436,0.9958
+Char-CNN (deep learning),Deep learning,0.9776,0.9703,0.8884,0.9276,0.9931
+Naive Bayes (char n-grams),Char n-grams,0.9703,0.9228,0.8906,0.9064,0.9913
+Random Forest (features),Lexical features,0.9604,0.9165,0.8299,0.8711,0.9794
+LightGBM (features),Lexical features,0.9589,0.9174,0.8189,0.8654,0.9808
+Decision Tree (features),Lexical features,0.9428,0.8332,0.8065,0.8196,0.9296
+Logistic Regression (features),Lexical features,0.9062,0.8433,0.5141,0.6388,0.9014

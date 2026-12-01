@@ -1,0 +1,75 @@
+{
+  "model": "XGBoost",
+  "tau": 0.9991971850395203,
+  "n_train": 125973,
+  "n_test": 22544,
+  "unseen_types": [
+    "apache2",
+    "httptunnel",
+    "mailbomb",
+    "mscan",
+    "named",
+    "processtable",
+    "ps",
+    "saint",
+    "sendmail",
+    "snmpgetattack",
+    "snmpguess",
+    "sqlattack",
+    "udpstorm",
+    "worm",
+    "xlock",
+    "xsnoop",
+    "xterm"
+  ],
+  "unseen_share": 0.16634137686302342,
+  "val_acc": 0.9993649449618967,
+  "std_acc": 0.7774574166075231,
+  "std_macro_f1": 0.5855294979623865,
+  "sens_acc": 0.839735628105039,
+  "sens_macro_f1": 0.6865639965505298,
+  "detection_rate": 0.8513987376295489,
+  "false_alarm_rate": 0.04469158686026156,
+  "std_detection_rate": 0.6534715187407465,
+  "std_false_alarm_rate": 0.02821542580578725,
+  "std_unseen_detection": 0.35706666666666664,
+  "sens_unseen_detection": 0.8154666666666667,
+  "per_class": {
+    "Normal": {
+      "precision": 0.8294885550786838,
+      "recall": 0.9553084131397385,
+      "f1-score": 0.8879636276621201,
+      "support": 9711.0
+    },
+    "DoS": {
+      "precision": 0.9601186063750926,
+      "recall": 0.8680965147453084,
+      "f1-score": 0.9117916226680747,
+      "support": 7460.0
+    },
+    "Probe": {
+      "precision": 0.6540843409023887,
+      "recall": 0.916150351094589,
+      "f1-score": 0.7632484514796972,
+      "support": 2421.0
+    },
+    "R2L": {
+      "precision": 0.8129370629370629,
+      "recall": 0.3223570190641248,
+      "f1-score": 0.4616530156366344,
+      "support": 2885.0
+    },
+    "U2R": {
+      "precision": 0.375,
+      "recall": 0.44776119402985076,
+      "f1-score": 0.40816326530612246,
+      "support": 67.0
+    }
+  },
+  "macro_avg": {
+    "precision": 0.7263257130586456,
+    "recall": 0.7019346984147223,
+    "f1-score": 0.6865639965505298,
+    "support": 22544.0
+  }
+}

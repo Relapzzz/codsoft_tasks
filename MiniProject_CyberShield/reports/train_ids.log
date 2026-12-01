@@ -1,0 +1,33 @@
+Train 125,973  test 22,544  attack names 39
+17 attack types only in the test set (16.6% of it): apache2, httptunnel, mailbomb, mscan, named, processtable, ps, saint, sendmail, snmpgetattack, snmpguess, sqlattack, udpstorm, worm, xlock, xsnoop, xterm
+Train classes: {'Normal': 67343, 'DoS': 45927, 'Probe': 11656, 'R2L': 995, 'U2R': 52}
+Test classes:  {'Normal': 9711, 'DoS': 7460, 'R2L': 2885, 'Probe': 2421, 'U2R': 67}
+  Logistic Regression  std acc=0.7820 F1=0.5894 | sens acc=0.7820 F1=0.5894 tau=0.1118 (27s)
+  Decision Tree        std acc=0.7443 F1=0.5262 | sens acc=0.7443 F1=0.5262 tau=1.0000 (1s)
+  Random Forest        std acc=0.7362 F1=0.4706 | sens acc=0.8345 F1=0.7082 tau=0.9700 (15s)
+  MLP Neural Network   std acc=0.7705 F1=0.6204 | sens acc=0.7939 F1=0.6170 tau=0.9977 (69s)
+  XGBoost              std acc=0.7775 F1=0.5855 | sens acc=0.8397 F1=0.6866 tau=0.9992 (24s)
+  LightGBM             std acc=0.7609 F1=0.5753 | sens acc=0.8255 F1=0.6833 tau=1.0000 (9s)
+
+              Model  Val. acc.  Std. acc.  Std. macro-F1  Sens. acc.  Sens. macro-F1  Detection rate  False alarms
+      Random Forest     0.9988     0.7362         0.4706      0.8345          0.7082          0.9471        0.1140
+            XGBoost     0.9994     0.7775         0.5855      0.8397          0.6866          0.8514        0.0447
+           LightGBM     0.9994     0.7609         0.5753      0.8255          0.6833          0.8647        0.0972
+ MLP Neural Network     0.9982     0.7705         0.6204      0.7939          0.6170          0.7836        0.0835
+Logistic Regression     0.9703     0.7820         0.5894      0.7820          0.5894          0.7811        0.0847
+      Decision Tree     0.9984     0.7443         0.5262      0.7443          0.5262          0.6479        0.0376
+
+Selected: XGBoost (tau = 0.9992)
+              precision    recall  f1-score   support
+
+      Normal     0.8295    0.9553    0.8880      9711
+         DoS     0.9601    0.8681    0.9118      7460
+       Probe     0.6541    0.9162    0.7632      2421
+         R2L     0.8129    0.3224    0.4617      2885
+         U2R     0.3750    0.4478    0.4082        67
+
+    accuracy                         0.8397     22544
+   macro avg     0.7263    0.7019    0.6866     22544
+weighted avg     0.8504    0.8397    0.8265     22544
+
+Saved models/ids_model.joblib and data/replay_sample.csv (total 149s)

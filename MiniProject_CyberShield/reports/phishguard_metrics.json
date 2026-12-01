@@ -1,0 +1,33 @@
+{
+  "n_raw": 420464,
+  "n_urls": 411097,
+  "n_train": 328877,
+  "n_test": 82220,
+  "malicious_share": 0.16127337343741258,
+  "best_model": "PhishGuard Hybrid (stacked)",
+  "accuracy": 0.9885672585745561,
+  "precision": 0.9755287941948433,
+  "recall": 0.9530165912518853,
+  "f1": 0.9641412985427634,
+  "roc_auc": 0.9974862960756317,
+  "cnn_seconds": 3141.0030477046967,
+  "reputation": {
+    "trusted_share": 0.28497932376550716,
+    "false_alarms_removed": 30,
+    "malicious_passed": 223,
+    "precision": 0.9774033540666089,
+    "recall": 0.9361990950226244,
+    "f1": 0.9563576133430916,
+    "accuracy": 0.9862198978350766
+  },
+  "confusion_matrix": [
+    [
+      68643,
+      317
+    ],
+    [
+      623,
+      12637
+    ]
+  ]
+}
